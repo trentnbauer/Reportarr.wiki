@@ -1,11 +1,11 @@
-# Reportarr docs
+# Reportarr wiki
 
-- [Configuration](Configuration.md): every environment variable, mixing env and UI settings, exporting `.env`, download clients
-- [Safety and limits](Safety-and-limits.md): dry run, the hourly and per-user limits, retries
-- [Web UI](Web-UI.md): the tabs, the Activity views, Test buttons, how failures clear
-- [Reverse proxy](Reverse-proxy.md): serving Reportarr under a path (nginx, Caddy)
-- [Notifications](Notifications.md): Discord, email, emailing the reporter, HTML email templates
-- [Subtitles](Subtitles.md): fixing subtitle reports with Bazarr
-- [How matching works](How-matching-works.md): how a Plex report or Seerr issue becomes a file to replace
-- [Security and limitations](Security-and-limitations.md)
-- [Development](Development.md): project layout, adding an integration, tests, versions
+- [Configuration](Configuration): every environment variable, mixing env and UI settings, exporting `.env`, download clients
+- [Safety and limits](Safety-and-limits): dry run, the hourly and per-user limits, retries
+- [Web UI](Web-UI): the tabs, the Activity views, Test buttons, how failures clear
+- [Reverse proxy](Reverse-proxy): serving Reportarr under a path (nginx, Caddy)
+- [Notifications](Notifications): Discord, email, emailing the reporter, HTML email templates
+- [Subtitles](Subtitles): fixing subtitle reports with Bazarr
+- [How matching works](How-matching-works): how a Plex report or Seerr issue becomes a file to replace
+- [Security and limitations](Security-and-limitations)
+- [Development](Development): project layout, adding an integration, tests, versions
