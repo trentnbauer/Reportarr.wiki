@@ -1,7 +1,5 @@
 # Reportarr docs
 
-The [README](../README.md) covers what Reportarr does and how to install it. These pages hold the detail.
-
 - [Configuration](Configuration.md): every environment variable, mixing env and UI settings, exporting `.env`, download clients
 - [Safety and limits](Safety-and-limits.md): dry run, the hourly and per-user limits, retries
 - [Web UI](Web-UI.md): the tabs, the Activity views, Test buttons, how failures clear
